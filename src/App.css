@@ -1,0 +1,80 @@
+:root {
+  --fs-primary: #802c6e;  
+  --fs-secondary: #6c757d;
+  --fs-success: #198754;
+  --fs-danger: #dc3545;
+  --fs-bg: #f8f9fa;
+  --fs-card-bg: #ffffff;
+  --fs-card-shadow: rgba(0, 0, 0, 0.1);
+}
+
+
+body {
+  background-color: var(--fs-bg);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  background-color: var(--fs-primary) !important;
+}
+.navbar .nav-link {
+  color: #fff !important;
+}
+.navbar .nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+
+.card {
+  background-color: var(--fs-card-bg);
+  box-shadow: 0 4px 8px 0 var(--fs-card-shadow);
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px 0 var(--fs-card-shadow);
+}
+
+
+.btn-primary {
+  background-color: var(--fs-primary);
+  border-color: var(--fs-primary);
+}
+.btn-primary:hover {
+  background-color: #5c1f50; 
+  border-color: #5c1f50;
+}
+
+.btn-secondary {
+  background-color: var(--fs-secondary);
+  border-color: var(--fs-secondary);
+}
+.btn-secondary:hover {
+  background-color: #545b62;
+  border-color: #545b62;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--fs-primary);
+}
+
+.footer {
+  background-color: var(--fs-primary);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.form-control:focus {
+  border-color: var(--fs-primary);
+  box-shadow: 0 0 0 0.2rem rgba(128, 44, 110, 0.25);
+}
+
+
+.badge {
+  background-color: var(--fs-primary);
+  color: #fff;
+}
